@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11100e">
+<meta name="description" content="듄 영화 세계관에서 나는 어떤 인물인지 알아보세요. 12문항, 16명의 인물.">
+<title>듄 | 성격 테스트</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100f0d;color:#e9dfcf;font-family:Georgia,"Noto Serif KR","Nanum Myeongjo",serif}.app{max-width:760px;margin:auto;min-height:100vh;border-left:1px solid #665039;border-right:1px solid #665039;background:#100f0d}.cover{min-height:270px;padding:35px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 110%,#c18a51,#64452d 35%,#201a14 75%,#100f0d)}.tiny{font:9px Arial,"Noto Sans KR",sans-serif;letter-spacing:3px;color:#c9a477;text-transform:uppercase}.cover h1{font-size:clamp(43px,11vw,68px);letter-spacing:9px;font-weight:normal;margin:17px 0;color:#f0dfc5}.subtitle{font:10px Arial,"Noto Sans KR",sans-serif;letter-spacing:3px;color:#c9b394}.content{padding:25px 20px}.hidden{display:none!important}h2{font-size:25px;font-weight:normal;line-height:1.25;margin:12px 0 15px}p{font:14px/1.65 Arial,"Noto Sans KR",sans-serif;color:#c5b9a7}.gold{background:#bd8950;color:#17110c;border:1px solid #d5aa78;padding:15px;font:bold 11px Arial,"Noto Sans KR",sans-serif;letter-spacing:2px;text-transform:uppercase;width:100%;margin-top:17px}.outline{background:transparent;color:#c9a477;border:1px solid #71583c;padding:12px 14px;font:10px Arial,"Noto Sans KR",sans-serif;letter-spacing:1px;text-transform:uppercase}.bar{height:3px;background:#393027;margin:12px 0 25px}.progress{height:3px;background:#c08a50;transition:width .25s}.question{font-size:24px;margin:12px 0 22px}.answers{display:grid;gap:10px}.answer{padding:15px;text-align:left;background:#1d1a16;color:#e9dfcf;border:1px solid #554531;font:14px/1.4 Arial,"Noto Sans KR",sans-serif;width:100%}.answer:hover{border-color:#d0a16c;background:#30251a}.letter{color:#c99a65;margin-right:12px}.watermark{font:11px Arial,"Noto Sans KR",sans-serif;letter-spacing:2px;color:#b38b5d;text-align:center;padding:17px 8px;border-top:1px solid #403326}.resultcard{background:radial-gradient(ellipse at 50% 0%,#58402a,#211912 55%,#11100e);border:1px solid #a17b4e;padding:25px 17px;text-align:center;position:relative}.resultcard:after{content:"";position:absolute;inset:7px;border:1px solid #8a6743;opacity:.5;pointer-events:none}.resultcard>*{position:relative;z-index:1}.portrait{font-size:55px;margin:20px}.name{font-size:35px;line-height:1.1;margin:13px 0;color:#f0dfc5}.percent{font-size:43px;color:#d4a36a;margin:15px 0 2px}.desc{font:14px/1.7 Arial,"Noto Sans KR",sans-serif;color:#d6c6b0;margin:18px auto;max-width:450px}.quote{font-size:16px;font-style:italic;color:#c99b69;margin:20px 0}.sig{font:11px Arial,"Noto Sans KR",sans-serif;letter-spacing:2px;color:#c69a68;margin-top:22px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}.actions button{margin:0}.foot{font:9px Arial,"Noto Sans KR",sans-serif;color:#a78c6c;text-align:center;letter-spacing:2px;padding:18px}@media(min-width:600px){.content{padding:32px 42px}}
+</style>
+</head>
+<body><main class="app">
+<header class="cover"><div class="tiny">THE IMPERIUM · ARRAKIS</div><h1>D U N E</h1><div class="subtitle">성격 테스트</div><div style="color:#bd8950;margin-top:22px;letter-spacing:8px">✧ ───── ✧</div><div class="tiny" style="margin-top:14px">16가지 운명 · 12번의 선택</div></header>
+<section class="content" id="intro"><div class="tiny">제국 기록보관소</div><h2>너의 운명은 어떤 얼굴일까?</h2><p>권력은 사람을 타락시킬 수 있다. 믿음은 사람을 바꿀 수 있다. 그리고 사막은 그곳을 건너는 자를 언제나 시험한다.</p><p>열두 번의 선택에 답하고, 듄 영화 세계관의 인물 중 너의 성격을 가장 잘 닮은 사람이 누구인지 알아봐.</p><button class="gold" id="start">아라키스로 들어가기 ↗</button><div class="watermark">@yuuusebasfilm</div></section>
+<section class="content hidden" id="test"><div style="display:flex;justify-content:space-between" class="tiny"><span>정체성 분석</span><span id="count">01 / 12</span></div><div class="bar"><div class="progress" id="progress" style="width:8.33%"></div></div><div class="tiny" id="num">선택 01</div><h2 class="question" id="question"></h2><div class="answers" id="answers"></div><button class="outline" id="back" style="margin-top:18px">← 이전</button><div class="watermark">@yuuusebasfilm</div></section>
+<section class="content hidden" id="result"><div class="resultcard"><div class="tiny">CLASSIFIED · IMPERIAL ARCHIVES</div><div class="portrait" id="symbol"></div><div class="tiny">듄 세계관 속 너의 정체성</div><div class="name" id="name"></div><div class="tiny" id="role"></div><div class="percent" id="percent"></div><div class="tiny">성격 일치도</div><div style="color:#bd8950;margin:18px">✧ ───── ✧</div><div class="desc" id="desc"></div><div class="quote" id="quote"></div><div class="sig">@yuuusebasfilm</div><div class="tiny" style="margin-top:17px">THE DESERT REMEMBERS</div></div><div class="actions"><button class="gold" id="share">공유하기 ↗</button><button class="outline" id="copy">결과 복사</button></div><button class="outline" id="again" style="width:100%;margin-top:10px">다시 하기</button><p id="message" style="text-align:center"></p><div class="watermark">@yuuusebasfilm · DUNE PROJECT</div></section>
+<footer class="foot">FEAR IS THE MIND-KILLER · ARRAKIS</footer>
+</main>
+<script>
+const C={
+paul:['폴 아트레이데스','황제','♜','리더십과 비전, 책임감. 다른 사람에게 영감을 줄 수 있지만, 네가 내린 결정의 무게가 가장 큰 적이 될 수도 있다.','두려움은 정신을 죽인다.'],
+chani:['채니','프레멘 전사','☾','독립적이고 용감하며 자신의 원칙에 충실하다. 누가 너 대신 결정하는 걸 받아들이지 않고, 너의 충성심은 늘 스스로 얻어 내야 한다.','나는 누구를 따르려고 태어나지 않았다.'],
+jessica:['레이디 제시카','베네 게세리트','✧','감정 지능과 전략적 사고 덕분에 다른 사람보다 한발 앞서 움직인다. 차분한 모습 뒤에는 놀라운 의지가 숨어 있다.','통제는 자기 자신에서 시작된다.'],
+duncan:['던컨 아이다호','전사','⚔','용감하고 끝까지 충성스럽다. 옳은 일을 하는 데 인정 같은 건 필요 없다.','충성은 행동으로 증명된다.'],
+feyd:['페이드 로타','하코넨의 후계자','☠','야망과 승부욕, 예측할 수 없는 성격. 도전할수록 신이 나고, 뒤에서 두 번째에 머무는 걸 견디지 못한다.','약함이 내 운명을 정하지는 않는다.'],
+baron:['하코넨 남작','권력의 설계자','♛','계산적이고 지배적이다. 권력은 인내와 전략으로 쌓는다는 걸 안다.','권력은 인내를 요구한다.'],
+stilgar:['스틸가','프레멘의 지도자','☀','너의 신념이 너의 나침반이다. 공동체와 전통, 함께하는 희생을 소중히 여긴다.','사막은 기억한다.'],
+gurney:['거니 할렉','베테랑','⚔','현실적이고 끈질기며 직설적이다. 경험을 통해 네 곁에 남는 사람을 소중히 여기는 법을 배웠다.','살아남는 것도 싸움이다.'],
+irulan:['이룰란','외교관','♕','잘 관찰하고 깊이 생각한다. 정보가 곧 힘이라는 걸 알고, 복잡한 상황에서도 능숙하게 움직인다.','역사는 그것을 이해하는 사람의 것이다.'],
+alia:['알리아 아트레이데스','혐오체','✧','강렬하고 직관적이며 복잡하다. 머리는 늘 몇 걸음 앞서 가는 것 같지만, 다스리기 힘든 모순을 안고 산다.','내 안에는 수많은 목소리가 산다.'],
+scytale:['스케이테일','페이스 댄서','◈','속을 알 수 없고 적응력이 좋다. 사람을 읽을 줄 알고, 상황이 요구하면 전략을 바꾼다.','무엇 하나 보이는 그대로인 것은 없다.'],
+mohiam:['대모 모히암','조종자','◇','절제되어 있고 엄격하며 인내심이 있다. 사람의 행동을 꿰뚫어 보고, 큰 변화에는 시간이 걸린다는 걸 안다.','계획 속의 계획.'],
+farok:['파록','프레멘 베테랑','⌁','기억과 경험, 그리고 뿌리와 깊이 이어져 있다. 지금의 너를 만든 것들을 잊는 건 받아들이지 않는다.','과거는 결코 사라지지 않는다.'],
+hayt:['헤이트','골라','⌘','생각이 깊고 기억과 정체성 사이에서 흔들린다. 진짜 자신이 누구인지 알아 가려 한다.','무엇이 우리를 우리 자신으로 만드는가?'],
+leto:['레토 2세 아트레이데스','후계자','☀','미래와 희망, 그리고 새로운 세대의 책임을 상징한다.','미래는 아직 쓰이지 않았다.'],
+ghanima:['가니마 아트레이데스','후계녀','✧','똑똑하고 강인하며 자신이 이어받은 것을 잘 안다. 강인함이란 자기 정체성을 지키는 것이기도 하다는 걸 안다.','내 운명은 과거의 복사본이 되지 않을 것이다.']
+};
+const Q=[
+['위기가 네 사람들을 위협한다. 어떻게 할래?',[['내가 지휘하고 나아갈 길을 정한다.','paul'],['내 사람들을 직접 지킨다.','duncan'],['모든 변수를 분석한다.','jessica'],['누가 이 위기를 일으켰는지 따진다.','farok']]],
+['절대 포기할 수 없는 가치는?',[['의무','paul'],['자유','chani'],['충성','duncan'],['진실','ghanima']]],
+['누군가 너를 조종하려 한다. 어떻게 반응해?',[['기다리면서 지켜본다.','jessica'],['정면으로 맞선다.','chani'],['상황을 뒤집는다.','scytale'],['상대의 전략을 그대로 이용한다.','mohiam']]],
+['어떻게 존중을 얻어?',[['다른 사람에게 영감을 줘서','stilgar'],['내 힘을 보여 줘서','feyd'],['지식과 경험으로','gurney'],['주도권을 놓지 않아서','baron']]],
+['미래를 바꿀 수 있다면…',[['재앙을 막으려고 할 것이다.','paul'],['내 사람들을 지킬 것이다.','stilgar'],['권력을 확실히 손에 쥘 것이다.','baron'],['각자 알아서 선택하게 둘 것이다.','chani']]],
+['너의 가장 큰 강점은?',[['직감','alia'],['적응력','scytale'],['버티는 힘','gurney'],['전략적인 머리','irulan']]],
+['너를 경쟁하게 만드는 건?',[['나 자신을 넘어서는 것','feyd'],['내 자리를 지키는 것','baron'],['내가 할 수 있다는 걸 증명하는 것','leto'],['불의를 두고 보지 않는 것','farok']]],
+['가장 두려운 건?',[['내 운명을 내 손으로 쥐지 못하게 되는 것','paul'],['나의 정체성을 잃는 것','hayt'],['내 원칙을 배신하는 것','stilgar'],['내 사람들을 지키지 못하는 것','duncan']]],
+['비밀을 알게 되면 어떻게 해?',[['파고들어서 알아낸다.','irulan'],['필요할 때까지 간직한다.','jessica'],['나에게 유리하게 쓴다.','scytale'],['정면으로 맞선다.','chani']]],
+['앞이 보이지 않는 미래 앞에서…',[['내가 보는 앞날을 믿는다.','paul'],['어떤 상황이 와도 대비한다.','gurney'],['내 공동체를 믿는다.','stilgar'],['내가 누구인지 찾아 나선다.','hayt']]],
+['어떤 희생이라면 받아들일 수 있어?',[['다른 사람들을 위해 내 편안함을 버리는 것','duncan'],['더 큰 목적을 위해 내 평판을 버리는 것','mohiam'],['새로 시작하기 위해 내 과거를 버리는 것','leto'],['가족을 지키기 위해 내 자존심을 버리는 것','ghanima']]],
+['너의 성격을 가장 잘 보여 주는 말은?',[['운명은 만들어 가는 것이다.','paul'],['누구도 나 대신 결정하지 않는다.','chani'],['정보가 곧 힘이다.','irulan'],['정체성은 쟁취하는 것이다.','hayt']]]
+];
+let answers=Array(12).fill(null),n=0,winner='';
+const $=id=>document.getElementById(id);
+function screen(id){['intro','test','result'].forEach(x=>$(x).classList.toggle('hidden',x!==id))}
+function draw(){let q=Q[n];$('count').textContent=String(n+1).padStart(2,'0')+' / 12';$('num').textContent='선택 '+String(n+1).padStart(2,'0');$('progress').style.width=((n+1)/12*100)+'%';$('question').textContent=q[0];$('answers').replaceChildren();q[1].forEach((a,i)=>{let b=document.createElement('button');b.className='answer';let s=document.createElement('span');s.className='letter';s.textContent=String.fromCharCode(65+i);b.append(s,document.createTextNode(a[0]));b.onclick=()=>{answers[n]=a[1];if(n<11){n++;draw()}else calculate()};$('answers').append(b)});$('back').disabled=n===0;$('back').style.opacity=n===0?'.3':'1'}
+function calculate(){let scores=Object.fromEntries(Object.keys(C).map(k=>[k,0]));answers.forEach(a=>scores[a]++);let ranked=Object.entries(scores).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));winner=ranked[0][0];let c=C[winner];$('symbol').textContent=c[2];$('name').textContent=c[0];$('role').textContent=c[1];$('desc').textContent=c[3];$('quote').textContent='“'+c[4]+'”';$('percent').textContent=Math.round(65+ranked[0][1]/12*30)+'%';screen('result')}
+function shareText(){return '듄에서 내 캐릭터는 '+C[winner][0]+'. 일치도 '+$('percent').textContent+'. 너는 누구야? @yuuusebasfilm'}
+$('start').onclick=()=>{screen('test');draw()};$('back').onclick=()=>{if(n>0){n--;draw()}};$('again').onclick=()=>{n=0;answers=Array(12).fill(null);screen('intro')};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(shareText());$('message').textContent='결과를 복사했어!'}catch(e){$('message').textContent=shareText()}};
+$('share').onclick=async()=>{let t=shareText();try{if(navigator.share)await navigator.share({title:'듄 속 나의 운명',text:t});else{await navigator.clipboard.writeText(t);$('message').textContent='결과를 복사했어.'}}catch(e){if(e.name!=='AbortError')$('message').textContent='복사 버튼을 눌러 줘.'}};
+</script></body></html>
